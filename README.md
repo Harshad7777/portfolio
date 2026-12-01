@@ -31,7 +31,10 @@ Modern, responsive personal portfolio website for **Harshad Rakshe** (Java Full 
 2. **To-Do List Web Application** (Duration: 1 Month | Team: Individual)
    - *Tech:* Java, Servlets, JSP, JDBC, MySQL, Apache Tomcat
    - Full-featured task tracking following classic MVC architecture deployed on Tomcat.
-3. **Personal Portfolio Website** (Duration: 2 Weeks | Team: Individual)
+3. **Spotify Clone — Web Music Player** (Team: Individual)
+   - *Tech:* HTML5, CSS3, JavaScript, GitHub Pages
+   - Responsive Spotify-inspired web player with dynamic playlist cards, live search, and interactive playbar/seekbar controls.
+4. **Personal Portfolio Website** (Duration: 2 Weeks | Team: Individual)
    - *Tech:* HTML5, CSS3, Bootstrap 5, JavaScript, Netlify, GitHub Pages
    - Mobile-first, animated, filterable portfolio showcasing credentials and case studies.
 
